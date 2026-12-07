@@ -17,6 +17,8 @@
     "diff": "node scripts/run-visual-diff.js",
     "diff:desktop": "node scripts/run-visual-diff.js desktop",
     "diff:mobile": "node scripts/run-visual-diff.js mobile",
+    "diff:tablet": "node scripts/run-visual-diff.js tablet",
+    "evaluate": "node scripts/evaluate-detection.js",
     "clean": "rimraf test-results playwright-report screenshots diff-report sanity-report"
   },
   "dependencies": {
