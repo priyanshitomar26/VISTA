@@ -1,7 +1,6 @@
 node_modules/
 dist/
 screenshots/
-diff-report/
 test-results/
 playwright-report/
 snapshots/
